@@ -13,7 +13,7 @@ Enter the `test-app` directory, checkout the appropriate branch and run `npm ci`
 
 ![](https://i.imgur.com/Y3vt0Ez.png)
 
-Enter each of the plugin directories (such as `spectra-pitch-perfect-plugin`, `spectra-bdsd-plugin`, etc.) Open one terminal window per plugin. Run `npm plugin.tscwatch` **within the src directory of the plugin folder!** It should say "Starting compilation in watch mode". Leave the terminal open.
+Enter each of the plugin directories (such as `spectra-pitch-perfect-plugin`, `spectra-bdsd-plugin`, etc.) Open one terminal window per plugin. Run `npm run plugin.tscwatch` **within the src directory of the plugin folder!** It should say "Starting compilation in watch mode". Leave the terminal open.
 
 - Run `tns install`. It should generate the iOS and Android folders within the `platform` folder, and symlink all the plugins specified in `package.json` with the `file:` prefix.
 - Enable Java 8 compatibility so the multidex stage doesn't fail.
