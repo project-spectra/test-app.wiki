@@ -58,6 +58,8 @@ The first three formants are 700, 1220, 2600.
 # Worked Example
 Example: Obtain F1, F2, and F3 of [this audio sample](https://github.com/project-spectra/test-app/files/3566711/pooling_recording_project_spectra.zip) of me saying the English word "pooling", in particular the excerpt of the vowel /uː/ (oo) from 00:00:95 to 00:01:00 titled `pooling_transfusion_oo_0_95_1_0.wav`, using the LPC root-finding method.
 
+The code as a single `.m` file is provided [here](https://gist.github.com/Transfusion/2d560696e62f335c741d712b479e127c)
+
 ## Results we should expect to get
 1. Open up Praat and load the sound sample in.
 ![](https://user-images.githubusercontent.com/3119646/64277028-f16eac80-cf7b-11e9-8c40-994efb44abef.png)
