@@ -140,7 +140,7 @@ A **transfer function** when dealing with time series in signal processing (like
 
 In the literature, it is common to model the vocal tract's transfer function as an [all-pole filter](https://www.ee.columbia.edu/~dpwe/e4896/lectures/E4896-L06.pdf), reproduced below. A pole is when the response function goes to infinite; i.e. when the denominator of the transfer function is 0. A zero occurs when the numerator is 0. Thus, a response function with a constant in the numerator is all-pole.
 
-![Untitled-3](https://user-images.githubusercontent.com/3119646/64478805-7823c380-d1e0-11e9-9739-019198488bbd.png)
+<img src="https://user-images.githubusercontent.com/3119646/64478805-7823c380-d1e0-11e9-9739-019198488bbd.png" alt="drawing" width="400"/>
 
 Transfer function of the vocal tract.
 
